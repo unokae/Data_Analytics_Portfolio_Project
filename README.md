@@ -1,7 +1,9 @@
 PROJECT OVERVIEW 
+
 This project demonstrates the application of business intelligence and data analytics techniques to non-life reinsurance operations. The project focuses on transforming operational and financial data into meaningful management information using Microsoft Power BI, DAX and SQL. An interactive Power BI dashboard was developed to support executive and operational management in monitoring business performance, evaluating key performance indicators (KPIs), identifying trends and generating actionable business insights. The solution demonstrates how data analytics can support informed decision-making, performance monitoring and business profitability assessment within the reinsurance industry. 
  
 BUSINESS PROBLEM 
+
 Reinsurance organisations generate substantial volumes of operational and financial data across underwriting, premium administration, technical accounts and claims management. Without an integrated analytical reporting environment, management may experience difficulties in: a) Monitoring premium performance across different classes of business. 
 b)	Evaluating the contribution of individual classes to total gross written premium. 
 c)	Assessing cedant and broker performance. 
@@ -23,6 +25,7 @@ g)	Present management insights to support operational and strategic decisions.
 h)	Demonstrate the application of SQL, data modelling and business intelligence techniques to a real-world business scenario. 
  
 TOOLS AND KNOWLEDGES 
+
 a)	Microsoft Power Bi: Dashboard development and data visualisation.  
 b)	DAX: KPI development, calculations and analytical measures.  
 c)	SQL: Data extraction, querying and analytical data preparation.  
@@ -39,6 +42,7 @@ d)	Claims Performance: Monitoring and analysis of claims-related performance ind
 e)	Business Performance and Profitability: Evaluation of underwriting performance and profitability indicators. 
  
 DATA PREPARATION AND MODELLING 
+
 The project uses structured datasets to demonstrate the application of data analytics techniques. The analytical process includes: 
 a)	Data inspection and preparation. 
 b)	Data cleaning and validation. 
@@ -48,6 +52,7 @@ e)	Development of calculated measures using DAX.
 f)	Creation of interactive reports and dashboards. 
  
 DASHBOARD AND VISUALISATIONS 
+
 The Power Bi dashboard presents relevant performance indicators through interactive visualisations, KPI cards, charts, tables and analytical reports. 
 Dashboard Screenshots 
 Business Performance: 
@@ -59,6 +64,7 @@ e)	R_ARP_TopN_Cedants_2023.png
 f)	R_ARP_TopN_Cedants_2024.png   
  
 Key Business Insights 
+
 The analytical outputs are intended to help management: 
 a)	Identify classes of business contributing the highest gross written premium. 
 b)	Evaluate the relative contribution of individual business classes. 
@@ -69,6 +75,7 @@ f)	Identify areas requiring management attention and corrective action.
 Specific findings and recommendations are documented in the accompanying management insights report. 
  
 BUSINESS VALUE AND RECOMMENDATIONS 
+
 The solution provides a management reporting framework that can support: 
 a)	Evidence-based business decisions. 
 b)	Improved monitoring of premium and claims performance. 
@@ -87,6 +94,7 @@ e)	Project overview and business requirements documentation.
 f)	Management insights and recommendations. 
  
 HOW TO EXPLORE THE PROJECT 
+
 a)	Review the project overview and business requirements documentation. 
 b)	Explore the dashboard screenshots to understand the analytical outputs. 
 c)	Examine the SQL queries and DAX documentation. 
@@ -95,6 +103,7 @@ e)	Review the management insights and recommendations.
 Note: The Power Bi file requires Microsoft Power Bi Desktop to explore interactively. Dataset availability and refresh functionality depend on the supplied sample data and data-source configuration. 
  
 TECHNOLOGIES 
+
 a)	Microsoft Power Bi  
 b)	DAX  
 c)	SQL  
@@ -107,6 +116,7 @@ i)	Data Visualisation
 j)	KPI Reporting 
  
 MANAGEMENT INSIGHTS & RECOMMENDATIONS 
+
 The real value of a business intelligence system is its ability to help management understand what is happening, why it is happening, what may happen next, and what action the organization should take. Alpha Reinsurance Plc is a fictional non-life reinsurance business operating in Nigeria. The financial figures are expressed in Nigerian naira, and the reporting period is the first twelve months of 2024. Alpha Re have a 20% projected growth rate policy! 
 . 
 I have used the below KPIs relevant to Alpha Re, a reinsurance company's non-life business performance and profitability to demonstrate how I can turn dashboard figures into actionable management insights. The figures below are illustrative they are not actual results from a real company but realistic examples. 
@@ -185,6 +195,7 @@ i)	Aviation: Generates ₦17.99 million in underwriting profit, with a 9% combin
 All classes collectively generate an underwriting profit of ₦564.68 million. An overall combined ratio of 35% may appear satisfactory, however, their individual results differ substantially. Accident is generating an incurred loss of ₦16.48 million consuming approximately 34% of its gross written premium. Management should review Accident claims experience, pricing, treaty terms, and acquisition costs to establish the causes of the loss. Any corrective action should be based on multi-period experience and the class's strategic importance to the overall portfolio. 
  
 CONCLUSION 
+
 This project demonstrates the use of business intelligence and data analytics to transform non-life reinsurance operational data into meaningful management information. It showcases practical capabilities in SQL querying, DAX calculations, data modelling, Power Bi dashboard development, KPI analysis and business performance reporting. The project reflects the application of analytical and technical skills to real-world business challenges and the delivery of actionable insights for management decision-making. 
 
 Project: Non-Life Reinsurance Business Intelligence & Performance Analytics 
@@ -200,5 +211,3 @@ Project Author: Emmanuel Unoka
 LinkedIn: https://www.linkedin.com/in/emmanuel-unoka-b52085249
 
 GitHub:  https://github.com/unokae
-
- 
