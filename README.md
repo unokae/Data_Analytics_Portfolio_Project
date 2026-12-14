@@ -7,7 +7,8 @@ This project demonstrates the application of business intelligence and data anal
  
 BUSINESS PROBLEM 
 
-Reinsurance organisations generate substantial volumes of operational and financial data across underwriting, premium administration, technical accounts and claims management. Without an integrated analytical reporting environment, management may experience difficulties in: a) Monitoring premium performance across different classes of business. 
+Reinsurance organisations generate substantial volumes of operational and financial data across underwriting, premium administration, technical accounts and claims management. Without an integrated analytical reporting environment, management may experience difficulties in: 
+a) Monitoring premium performance across different classes of business. 
 b)	Evaluating the contribution of individual classes to total gross written premium. 
 c)	Assessing cedant and broker performance. 
 d)	Monitoring technical account performance. 
@@ -78,7 +79,7 @@ e)	Evaluate the relationship between premium generation, underwriting expenses a
 f)	Identify areas requiring management attention and corrective action. 
 Specific findings and recommendations are documented in the accompanying management insights report. 
  
-BUSINESS VALUE AND RECOMMENDATIONS 
+BUSINESS VALUE
 
 The solution provides a management reporting framework that can support: 
 a)	Evidence-based business decisions. 
