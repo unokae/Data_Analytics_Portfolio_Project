@@ -48,6 +48,7 @@ d)	Claims Performance: Monitoring and analysis of claims-related performance ind
 e)	Business Performance and Profitability: Evaluation of underwriting performance and profitability indicators. 
  
 DATA PREPARATION AND MODELLING 
+
 The project uses structured datasets to demonstrate the application of data analytics techniques. The analytical process includes: 
 a)	Data inspection and preparation. 
 b)	Data cleaning and validation. 
