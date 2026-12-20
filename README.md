@@ -1,10 +1,9 @@
 # Data_Analytics_Portfolio_Project
 Business Data Analytics Project demonstrating data analysis, visualisation and business intelligence skills. 
 
-## Dashboard Preview
+## DASHBOARD PREVIEW
 
-![EXECUTIVE OVERVIEW]
-(05_Screenshots/R_ARP_Business_Performance_2024.png) 
+![EXECUTIVE OVERVIEW](05_Screenshots/R_ARP_Business_Performance_2024.png) 
 
 PROJECT OVERVIEW 
 
