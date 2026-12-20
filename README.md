@@ -1,6 +1,11 @@
 # Data_Analytics_Portfolio_Project
 Business Data Analytics Project demonstrating data analysis, visualisation and business intelligence skills. 
 
+## Dashboard Preview
+
+![EXECUTIVE OVERVIEW]
+(05_Screenshots/R_ARP_Business_Performance_2024.png) 
+
 PROJECT OVERVIEW 
 
 This project demonstrates the application of business intelligence and data analytics techniques to non-life reinsurance operations. The project focuses on transforming operational and financial data into meaningful management information using Microsoft Power BI, DAX and SQL. An interactive Power BI dashboard was developed to support executive and operational management in monitoring business performance, evaluating key performance indicators (KPIs), identifying trends and generating actionable business insights. The solution demonstrates how data analytics can support informed decision-making, performance monitoring and business profitability assessment within the reinsurance industry. 
